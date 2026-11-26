@@ -1,0 +1,10 @@
+Connection: http_nyc_tlc, base URL https://d37ci6vzurychx.cloudfront.net/
+Parameter: months, type Array, values like ["2024-01", "2024-02", etc., up to "2026-08"]
+Structure: ForEach (batch count 4) → Copy data
+Source: HTTP, format Binary
+Relative URL:
+@concat('trip-data/yellow_tripdata_', item(), '.parquet')
+Sink folder:
+@concat('bronze/nyc_taxi/yellow/', substring(item(), 0, 4), '/', substring(item(), 5, 2))
+Sink file name:
+@concat('yellow_tripdata_', item(), '.parquet')
