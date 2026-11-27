@@ -40,6 +40,10 @@ COVID period is included — it is the clearest natural experiment in the datase
 
 `pl_master_refresh` does all of this on a daily schedule.
 
+## Visualization
+
+1. Pipeline of the whole process:![Orchestrating Pipeline](tests/pipeline.jpg)
+
 ## Notes
 
 - OpenAQ needs an API key (`X-API-Key`). Not stored in this repo — set it in the dataflow.
