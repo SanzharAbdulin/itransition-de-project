@@ -44,6 +44,9 @@ COVID period is included — it is the clearest natural experiment in the datase
 
 1. Pipeline of the whole process:![Orchestrating Pipeline](tests/pipeline.jpg)
 
+## Results
+Dashboard could be present to you only via pdf, due to sharing restrictions of my school domain on account: [rpt_mobility.pdf](results/rpt_mobility.pdf)
+
 ## Notes
 
 - OpenAQ needs an API key (`X-API-Key`). Not stored in this repo — set it in the dataflow.
