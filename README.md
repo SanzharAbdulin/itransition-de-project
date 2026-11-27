@@ -1,7 +1,7 @@
 # NYC Mobility, Air Quality and Economy — Microsoft Fabric
 
 Medallion-architecture data platform combining NYC taxi trips, air quality,
-FX rates and US GDP. Built on Microsoft Fabric.
+FX rates and US GDP. Built on Microsoft Fabric, covering the 7-year range (from 2019-2026) to see the trends of the long-term picture
 
 ## Architecture
 
@@ -30,7 +30,7 @@ COVID period is included — it is the clearest natural experiment in the datase
     sql/gold/           Warehouse DDL, view, stored procedure
     dataflows/          Power Query M scripts
     pipelines/          Pipeline definitions and notes
-    docs/               Data dictionary, lineage, governance
+    documentation/      Project documentation, graph, governance, dictionary
 
 ## Running it
 
