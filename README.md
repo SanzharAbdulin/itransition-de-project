@@ -30,7 +30,7 @@ COVID period is included — it is the clearest natural experiment in the datase
     sql/gold/           Warehouse DDL, view, stored procedure
     dataflows/          Power Query M scripts
     pipelines/          Pipeline definitions and notes
-    docs/               Data dictionary, lineage, governance
+    documentation/      Project documentation, graph, governance, dictionary
 
 ## Running it
 
